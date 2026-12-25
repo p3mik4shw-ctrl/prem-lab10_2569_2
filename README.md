@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: Pemika Sihawomg
+# STUDENT ID:690610777
